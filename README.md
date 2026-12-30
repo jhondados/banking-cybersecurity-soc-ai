@@ -8,6 +8,15 @@
 
 > O banco, as pessoas, os ataques e os valores são simulados. As técnicas do MITRE ATT&CK e as normas são reais. O projeto não tem certificação e não substitui uma auditoria.
 
+> [!IMPORTANT]
+> **O banco deste projeto é fictício.** Ele existe para demonstrar a solução, sem usar dados de nenhum cliente.
+>
+> **O que é real no mapa:** o Pix e as fraudes do país, do Banco Central. População, PIB e idade, do IBGE. IDH de 2010, do Atlas do Desenvolvimento Humano. Veja as [fontes](spark/FONTES.md).
+>
+> **O que é simulado:** clientes, ataques, golpes por cidade e perdas. Esses números mostram como o painel funciona. Não são descobertas sobre o Brasil.
+
+**[▶ Abrir o mapa do Pix e dos golpes](https://jhondados.github.io/banking-cybersecurity-soc-ai/mapa/)**
+
 ## O que você encontra aqui
 
 | Assunto | Onde ver |

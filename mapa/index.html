@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>O mapa do Pix e dos golpes, cidade por cidade · Jhon Martinez</title>
 <meta name="description" content="Mapa dos 5.571 municípios com Pix real do Banco Central, população, PIB e IDH reais e golpes bancários simulados. Filtros, análises, projeções e arquitetura em Spark e AWS.">
+<link rel="canonical" href="https://jhondados.github.io/banking-cybersecurity-soc-ai/mapa/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://jhondados.github.io/banking-cybersecurity-soc-ai/mapa/">
+<meta property="og:title" content="O mapa do Pix e dos golpes">
+<meta property="og:description" content="Pix real de cada cidade do Brasil, cruzado com renda, idade e IDH. O banco e os golpes por cidade são fictícios.">
+<meta property="og:image" content="https://jhondados.github.io/banking-cybersecurity-soc-ai/mapa/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta name="author" content="Jhon Martinez">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
 </head>
@@ -18,8 +29,11 @@
 <section class="palco" id="mapa" aria-label="Mapa">
   <div class="abre">
     <h1>O mapa do Pix e dos golpes</h1>
-    <p data-banco="O Pix vem do Banco Central, e os golpes vêm dos arquivos deste banco. Escolha um estado, entre em um município e cruze os dois.">O Pix é real, cidade por cidade. Os golpes por cidade são de um banco inventado, porque esse dado não é público. Escolha um estado, entre em um município e cruze os dois.</p>
-    <p class="selo"><b class="real">Real: Pix, população, PIB, idade e IDH</b><b class="sim" data-banco="Do banco: clientes e golpes. Uso interno, não publique">Simulado: clientes e golpes</b></p>
+    <p data-banco="O Pix vem do Banco Central, e os golpes vêm dos arquivos deste banco. Escolha um estado, entre em um município e cruze os dois.">Escolha um estado, entre em um município e cruze o Pix com renda, idade, IDH e golpes.</p>
+    <div class="aviso" role="note" aria-label="O que é real e o que é simulado">
+      <p class="real"><b>Dados reais</b><span>Pix e fraudes do país, do Banco Central. População, PIB e idade, do IBGE. IDH de 2010, do Atlas do Desenvolvimento Humano.</span></p>
+      <p class="sim"><b data-banco="Dados do banco">Banco fictício</b><span data-banco="Clientes e golpes vêm dos arquivos deste banco. Uso interno, não publique.">Clientes e golpes são simulados, sem dados de nenhum cliente. Os golpes por cidade mostram como o painel funciona. Não são descobertas sobre o Brasil.</span></p>
+    </div>
   </div>
   <div class="tela">
     <div class="filtros" id="filtros" role="group" aria-label="Filtros"></div>

@@ -11,6 +11,7 @@ button,select,input{font:inherit;color:inherit}a{color:var(--azul)}h1,h2,h3{line
 /* palco escuro */
 .palco{background:radial-gradient(900px 620px at 62% 46%,#1b4596 0,transparent 68%),linear-gradient(180deg,var(--n0),var(--n1) 40%,#0a1b40);color:var(--nt);padding:clamp(20px,2.4vw,32px) clamp(16px,3vw,40px) 26px}
 .abre{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 48px;align-items:center;margin-bottom:22px}.abre h1{grid-row:span 2;font-size:clamp(2.1rem,4vw,3.5rem);max-width:12ch;font-weight:800;letter-spacing:-.035em}.abre p{margin:0;max-width:66ch;font-size:1.05rem;color:var(--nt2)}
+.aviso{display:grid;grid-template-columns:1fr 1.35fr;gap:12px;margin-top:10px}.abre .aviso p{max-width:none;padding:13px 16px 14px;border-radius:12px;background:#0b2350;border:1px solid #53a9f0;font-size:1rem;line-height:1.45;color:var(--nt)}.abre .aviso .real{border-color:#45b39f}.aviso b{display:block;margin-bottom:3px;font-size:1.1rem;color:#8cc8ff}.aviso .real b{color:#7fdcc6}
 .selo{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.95rem!important}.selo b{font-weight:650;color:var(--nt)}.selo b::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px;background:#53a9f0}.selo .real::before{background:#45b39f}
 .filtros{display:grid;gap:10px;align-content:start}
 .filtros label,.campo{display:grid;gap:5px;font-size:13px;font-weight:600;color:var(--nt2);min-width:0;position:relative}
@@ -54,7 +55,7 @@ pre{margin:0;padding:18px;border-radius:14px;background:#050f27;color:#d5e4ff;fo
 footer{padding:28px clamp(16px,3vw,40px);background:var(--n0);color:var(--nt2);font-size:14.5px}footer a{color:#fff}footer p{margin:0;max-width:90ch}
 @media(max-width:1200px){.tela{grid-template-columns:minmax(0,1fr) 330px}.filtros{grid-column:1/-1;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));align-items:end}}
 @media(max-width:1020px){.abre{grid-template-columns:minmax(0,1fr);gap:12px}.abre h1{max-width:none}.tela{grid-template-columns:minmax(0,1fr)}.quadro{height:min(74vh,620px)}.grade{grid-template-columns:minmax(0,1fr)}.a,.a.l,.a.c{grid-column:auto}.via{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 0}.via button{min-height:0}.passo,.duas,#dados .meio{grid-template-columns:minmax(0,1fr)}.bola{display:none}}
-@media(max-width:640px){.topo{display:block;padding-bottom:4px}.filtros{grid-template-columns:1fr 1fr}.tri{grid-template-columns:1fr}.legenda li{width:40px}.legenda{padding:9px 11px}.barras{font-size:13.5px}}
+@media(max-width:640px){.aviso{grid-template-columns:1fr}.topo{display:block;padding-bottom:4px}.filtros{grid-template-columns:1fr 1fr}.tri{grid-template-columns:1fr}.legenda li{width:40px}.legenda{padding:9px 11px}.barras{font-size:13.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bola{display:none}}
 /* no celular, o mapa vem logo depois dos quatro filtros principais; o resto abre em um toque */
 .a,.duas>*,.passo>*,.meio>*{min-width:0}.mais{display:none}

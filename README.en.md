@@ -8,6 +8,15 @@
 
 > The bank, people, attacks and amounts are simulated. The MITRE ATT&CK techniques and the regulations are real. This project holds no certification and does not replace an audit.
 
+> [!IMPORTANT]
+> **The bank in this project is fictional.** It exists to demonstrate the solution, and no customer data was used.
+>
+> **What is real in the map:** Pix payments and nationwide Pix fraud, from the Central Bank of Brazil. Population, GDP and age, from the national statistics office (IBGE). The 2010 human development index (HDI), from the Atlas of Human Development in Brazil. See the [sources](spark/FONTES.md) (in Portuguese).
+>
+> **What is simulated:** customers, attacks, scams by city and losses. These numbers show how the dashboard works. They are not findings about Brazil.
+
+**[▶ Open the map of Pix and scams](https://jhondados.github.io/banking-cybersecurity-soc-ai/mapa/)** (in Portuguese)
+
 ## What is inside
 
 | Topic | Where |
