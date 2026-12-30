@@ -1,0 +1,22 @@
+title: País novo com aparelho novo
+id: c554f2f4-1979-5c89-912c-7aba598f3924
+status: experimental
+description: Regra do projeto banking-cybersecurity-soc-ai. Os campos são somas por identidade e por hora. Ajuste os nomes e os limites ao seu banco.
+references:
+    - https://attack.mitre.org/techniques/T1078/
+author: Jhon Martinez
+date: 2026-12-30
+tags:
+    - attack.initial-access
+    - attack.t1078
+logsource:
+    product: banco-simulado
+    service: resumo-por-hora
+detection:
+    selecao:
+        pais_novo|gte: 1
+        aparelho_novo|gte: 1
+    condition: selecao
+falsepositives:
+    - Viagem com celular novo
+level: medium

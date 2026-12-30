@@ -1,0 +1,25 @@
+{
+ "aviso": "Todos os valores são exemplos para estudo. Troque pelos números do seu banco antes de decidir qualquer coisa.",
+ "cenarios": {
+  "fornecedor_pix": {"nome": "Fornecedor invadido desvia Pix", "vezes_ano": 0.35, "perda_mi": [1.5, 45], "ativo": "Conta de liquidação do Pix", "dono": "Diretoria de pagamentos", "min_reagir": 45},
+  "ransomware": {"nome": "Sequestro de dados", "vezes_ano": 0.25, "perda_mi": [2, 38], "ativo": "Servidores e estações", "dono": "Diretoria de tecnologia", "min_reagir": 180},
+  "vazamento_api": {"nome": "Vazamento pela API", "vezes_ano": 0.6, "perda_mi": [0.6, 14], "ativo": "Dados de clientes", "dono": "Encarregado de dados", "min_reagir": 240},
+  "interno": {"nome": "Funcionário vende dados", "vezes_ano": 0.9, "perda_mi": [0.2, 5], "ativo": "Dados de clientes", "dono": "Diretoria de pessoas", "min_reagir": 1440},
+  "senhas_vazadas": {"nome": "Senhas vazadas testadas no app", "vezes_ano": 5, "perda_mi": [0.05, 1.2], "ativo": "Contas de clientes", "dono": "Diretoria de canais digitais", "min_reagir": 30},
+  "cansaco_mfa": {"nome": "Pedidos de MFA até a pessoa aceitar", "vezes_ano": 1.6, "perda_mi": [0.1, 4], "ativo": "Contas de funcionários", "dono": "Diretoria de tecnologia", "min_reagir": 120},
+  "injecao_ia": {"nome": "Ordem escondida no assistente de IA", "vezes_ano": 1.8, "perda_mi": [0.05, 3], "ativo": "Assistente de atendimento", "dono": "Diretoria de dados e IA", "min_reagir": 60},
+  "ddos": {"nome": "Avalanche de acessos", "vezes_ano": 3, "perda_mi": [0.05, 1.5], "ativo": "App e internet banking", "dono": "Diretoria de tecnologia", "min_reagir": 20}
+ },
+ "controles": {
+  "deteccao_ia": {"nome": "Detecção em camadas com IA", "custo_mi": 1.4, "tipo": "detectar", "cmn": ["III", "VI"], "freq": {}, "perda": {"fornecedor_pix": 0.55, "ransomware": 0.45, "vazamento_api": 0.5, "interno": 0.45, "senhas_vazadas": 0.35, "cansaco_mfa": 0.45, "injecao_ia": 0.35, "ddos": 0.1}},
+  "agentes": {"nome": "Agentes com aprovação humana", "custo_mi": 0.6, "tipo": "responder", "cmn": ["III", "VI"], "freq": {}, "perda": {"fornecedor_pix": 0.25, "ransomware": 0.2, "vazamento_api": 0.2, "interno": 0.15, "senhas_vazadas": 0.25, "cansaco_mfa": 0.25, "injecao_ia": 0.25, "ddos": 0.1}},
+  "isolamento_pix": {"nome": "Ambiente do Pix isolado e chave em cofre físico", "custo_mi": 1.8, "tipo": "proteger", "cmn": ["II", "XI", "XII"], "freq": {"fornecedor_pix": 0.6}, "perda": {"fornecedor_pix": 0.5}},
+  "mfa_forte": {"nome": "MFA que resiste a golpe, com chave física", "custo_mi": 0.7, "tipo": "proteger", "cmn": ["I", "IX"], "freq": {"fornecedor_pix": 0.4, "ransomware": 0.35, "cansaco_mfa": 0.85, "senhas_vazadas": 0.25}, "perda": {}},
+  "menor_acesso": {"nome": "Menor acesso e revisão de fornecedores", "custo_mi": 0.5, "tipo": "proteger", "cmn": ["IX"], "freq": {"interno": 0.3, "fornecedor_pix": 0.2}, "perda": {"interno": 0.35, "ransomware": 0.2, "cansaco_mfa": 0.3}},
+  "copias": {"nome": "Cópias que ninguém consegue apagar", "custo_mi": 0.9, "tipo": "recuperar", "cmn": ["VII"], "freq": {}, "perda": {"ransomware": 0.6}},
+  "api_segura": {"nome": "Autorização por cliente em cada chamada da API", "custo_mi": 0.45, "tipo": "proteger", "cmn": ["XIII", "VIII"], "freq": {"vazamento_api": 0.65}, "perda": {"vazamento_api": 0.2}},
+  "borda": {"nome": "Proteção de borda e limite de pedidos", "custo_mi": 0.6, "tipo": "proteger", "cmn": ["XI"], "freq": {"senhas_vazadas": 0.45}, "perda": {"ddos": 0.65, "senhas_vazadas": 0.2}},
+  "trava_ia": {"nome": "Travas do assistente de IA", "custo_mi": 0.25, "tipo": "proteger", "cmn": ["XIII", "IV"], "freq": {"injecao_ia": 0.35}, "perda": {"injecao_ia": 0.6}},
+  "pessoas": {"nome": "Treino e simulação com funcionários", "custo_mi": 0.3, "tipo": "proteger", "cmn": ["V"], "freq": {"ransomware": 0.2, "cansaco_mfa": 0.2, "interno": 0.1}, "perda": {}}
+ }
+}

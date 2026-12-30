@@ -1,0 +1,22 @@
+title: Saída grande de dados
+id: ddb2305b-7120-527f-9160-a2c879d9f1be
+status: experimental
+description: Regra do projeto banking-cybersecurity-soc-ai. Os campos são somas por identidade e por hora. Ajuste os nomes e os limites ao seu banco.
+references:
+    - https://attack.mitre.org/techniques/T1567/
+author: Jhon Martinez
+date: 2026-12-30
+tags:
+    - attack.exfiltration
+    - attack.t1567
+logsource:
+    product: banco-simulado
+    service: resumo-por-hora
+detection:
+    selecao:
+        mb_saida|gte: 250
+    condition: selecao
+falsepositives:
+    - Fechamento do mês
+    - Envio a auditoria
+level: high

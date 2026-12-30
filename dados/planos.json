@@ -1,0 +1,75 @@
+{
+ "fornecedor_pix": {
+  "nome": "Desvio de Pix por fornecedor invadido", "dispara": "Uso da chave de assinatura fora do cofre, ou Pix alto para muitos destinos novos vindo de um fornecedor.",
+  "volta_h": 2, "perda_dados_min": 0, "manual": "Liquidar pelo caminho reserva, com limite menor por operação e dupla conferência.",
+  "passos": [
+   [0, "Plantão de segurança", "Confirmar o alerta em dois sistemas diferentes", "Evita parar o Pix por engano"],
+   [5, "Plantão de segurança", "Bloquear a identidade do fornecedor e encerrar as sessões", "Corta o acesso de quem está dentro"],
+   [10, "Diretoria de pagamentos", "Revogar a chave de assinatura e ativar a reserva", "Sem a chave, nenhuma ordem falsa é aceita"],
+   [15, "Diretoria de pagamentos", "Reter os Pix suspeitos e avisar os bancos que receberam", "O dinheiro se espalha em minutos"],
+   [30, "Segurança e jurídico", "Guardar registros, imagens e a chave revogada", "Sem prova, não há investigação nem devolução"],
+   [60, "Diretor responsável", "Comunicar o Banco Central, se os critérios de crise forem atingidos", "A norma pede comunicação em tempo"],
+   [90, "Tecnologia", "Trocar todas as credenciais que o fornecedor podia usar", "O invasor pode ter guardado mais de uma"],
+   [120, "Diretoria de pagamentos", "Voltar aos poucos, com limite baixo e acompanhamento", "Um segundo ataque costuma testar a volta"]],
+  "nao": ["Desligar servidores antes de guardar a memória", "Avisar o fornecedor pelo e-mail que pode estar invadido", "Voltar com a mesma chave"],
+  "volta": ["Chave nova em uso, com teste de assinatura", "Nenhum acesso do fornecedor sem MFA forte", "Conciliação do dia fechada, centavo por centavo"]},
+ "ransomware": {
+  "nome": "Sequestro de dados", "dispara": "Milhares de arquivos alterados em uma hora, ou cópias de segurança apagadas.",
+  "volta_h": 8, "perda_dados_min": 60, "manual": "Agências atendem com o sistema reserva, só para saque, depósito e pagamento.",
+  "passos": [
+   [0, "Plantão de segurança", "Isolar as máquinas atingidas da rede, sem desligar", "Para a propagação e guarda a memória"],
+   [10, "Tecnologia", "Bloquear as contas de administrador usadas", "É com elas que o ataque se espalha"],
+   [20, "Tecnologia", "Desconectar e proteger as cópias de segurança", "O invasor procura as cópias primeiro"],
+   [45, "Segurança", "Descobrir por onde entrou e desde quando", "Restaurar sem saber traz o invasor de volta"],
+   [90, "Diretor responsável", "Reunir a sala de crise e acionar o jurídico", "Decisões caras precisam de dono"],
+   [180, "Tecnologia", "Restaurar em ambiente limpo, começando pelo Pix e pelas contas", "Volta primeiro o que o cliente usa"],
+   [360, "Comunicação", "Informar clientes e funcionários com fatos confirmados", "O silêncio vira boato"],
+   [480, "Negócio e tecnologia", "Conferir os saldos antes de reabrir", "Um saldo errado custa mais que uma hora parada"]],
+  "nao": ["Pagar o resgate por conta própria", "Reiniciar as máquinas para ver se volta", "Restaurar por cima da máquina invadida"],
+  "volta": ["Porta de entrada fechada", "Senhas de administrador trocadas", "Cópia testada e saldos conferidos"]},
+ "vazamento_api": {
+  "nome": "Vazamento de dados de clientes", "dispara": "Uma origem pedindo contas em sequência, ou saída grande de dados.",
+  "volta_h": 4, "perda_dados_min": 0, "manual": "Consulta de dados só pela agência ou pela central, com senha.",
+  "passos": [
+   [0, "Plantão de segurança", "Limitar a origem e desligar a consulta atingida", "Cada minuto são mais clientes expostos"],
+   [15, "Tecnologia", "Conferir se a API verifica o dono de cada conta", "É a falha mais comum neste tipo de caso"],
+   [40, "Segurança", "Listar quais clientes e quais dados saíram", "Sem a lista, não dá para avisar ninguém"],
+   [90, "Encarregado de dados", "Avaliar o risco para as pessoas", "É isso que define a comunicação à ANPD"],
+   [240, "Tecnologia", "Publicar a correção e testar com outra pessoa", "Quem corrige não deve ser o único a conferir"],
+   [1440, "Encarregado de dados", "Preparar o comunicado à ANPD e aos clientes", "Prazo de 3 dias úteis, contado do momento em que se sabe que dados pessoais foram atingidos"]],
+  "nao": ["Esperar ter certeza de tudo para começar a contar o prazo", "Apagar os registros da API", "Dizer que está resolvido sem teste"],
+  "volta": ["Correção no ar, com teste automático", "Lista de clientes atingidos fechada", "Comunicados aprovados por uma pessoa"]},
+ "senhas_vazadas": {
+  "nome": "Roubo de contas em massa", "dispara": "Dezenas de senhas erradas por hora da mesma origem.",
+  "volta_h": 2, "perda_dados_min": 0, "manual": "Contas atingidas só fazem Pix depois de novo cadastro do aparelho.",
+  "passos": [
+   [0, "Plantão de segurança", "Limitar os pedidos da origem", "Derruba a velocidade do ataque"],
+   [5, "Canais digitais", "Pedir novo login nas contas que entraram", "Separa o dono da conta de quem tem a senha"],
+   [15, "Prevenção a fraudes", "Reter Pix de aparelhos novos nessas contas", "É o próximo passo do ladrão"],
+   [60, "Atendimento", "Avisar os clientes, sem links na mensagem", "Golpistas copiam o aviso do banco"],
+   [120, "Canais digitais", "Oferecer entrada sem senha", "Senha que não existe não vaza"]],
+  "nao": ["Bloquear todos os clientes do país", "Mandar link para trocar a senha"],
+  "volta": ["Taxa de senhas erradas no nível normal", "Contas atingidas com aparelho confirmado"]},
+ "injecao_ia": {
+  "nome": "Assistente de IA enganado", "dispara": "Ordem suspeita no texto e consulta fora do costume feita pelo assistente.",
+  "volta_h": 3, "perda_dados_min": 0, "manual": "O atendimento passa para pessoas, com fila de prioridade.",
+  "passos": [
+   [0, "Plantão de segurança", "Pausar as ferramentas do assistente e manter a conversa", "Sem ferramenta, ele fala, mas não age"],
+   [10, "Dados e IA", "Guardar as conversas e as chamadas de ferramenta", "É a única forma de saber o que ele fez"],
+   [30, "Dados e IA", "Conferir se cada consulta era do próprio cliente", "O estrago está no dado, não na frase"],
+   [60, "Encarregado de dados", "Avaliar se houve vazamento", "Se houve, segue o plano de vazamento"],
+   [120, "Dados e IA", "Reduzir permissões e repetir a lista de ataques conhecidos", "A trava fica na ferramenta, e não no texto"]],
+  "nao": ["Corrigir só o texto de instrução", "Deixar o modelo decidir quem pode ver o quê"],
+  "volta": ["Ferramentas presas ao cliente da conversa", "Lista de ataques sem nenhum acerto"]},
+ "ddos": {
+  "nome": "App fora do ar por excesso de acessos", "dispara": "Pedidos muito acima do costume e clientes sem resposta.",
+  "volta_h": 1, "perda_dados_min": 0, "manual": "Página leve com saldo e Pix, e aviso no site e nas redes.",
+  "passos": [
+   [0, "Plantão de tecnologia", "Ligar a proteção do provedor de rede", "O volume precisa parar antes de chegar ao banco"],
+   [5, "Plantão de segurança", "Procurar outro ataque escondido no barulho", "Uma avalanche pode ser distração"],
+   [10, "Canais digitais", "Ativar a versão leve do app", "Pagar e receber vêm primeiro"],
+   [20, "Comunicação", "Avisar que o dinheiro está seguro e onde acompanhar", "Reduz ligações e corrida às agências"],
+   [60, "Tecnologia", "Voltar às funções aos poucos", "Todos voltam ao mesmo tempo e derrubam de novo"]],
+  "nao": ["Aumentar servidores sem limite de custo", "Ignorar os outros alertas durante o ataque"],
+  "volta": ["Pedidos no nível normal por 30 minutos", "Nenhum outro incidente aberto"]}
+}

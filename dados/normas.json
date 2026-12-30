@@ -1,0 +1,19 @@
+{
+ "fonte": "Resolução CMN nº 4.893/2021, art. 3º, § 2º, com a redação da Resolução CMN nº 5.274/2025. Prazo de adaptação: 1º de março de 2026.",
+ "controles": [
+  ["I", "Autenticação", "Proteger", "MFA e entrada sem senha", "Regra de MFA negado e plano para contas roubadas", "parcial"],
+  ["II", "Criptografia", "Proteger", "Dados cifrados e chaves em cofre físico", "Alerta de chave do Pix usada fora do cofre", "parcial"],
+  ["III", "Prevenção e detecção de intrusão", "Detectar", "Regras, modelo treinado e modelo do comportamento normal", "Três camadas medidas em 30 dias de teste", "mostrado"],
+  ["IV", "Prevenção de vazamento", "Proteger", "Limite de saída e máscara de dados pessoais", "Sinal de saída de dados e plano de vazamento", "mostrado"],
+  ["V", "Proteção contra programas maliciosos", "Proteger", "Proteção nas máquinas e isolamento", "Sinal de programa raro e plano de sequestro de dados", "parcial"],
+  ["VI", "Rastreabilidade", "Detectar", "Registros de ponta a ponta, que ninguém altera", "Rastro de cada passo dos agentes", "mostrado"],
+  ["VII", "Cópias de segurança", "Recuperar", "Cópias que ninguém apaga, com teste de volta", "Plano de volta, sem execução real", "plano"],
+  ["VIII", "Avaliação e correção de vulnerabilidades", "Identificar", "Varredura, prioridade por risco e teste de intrusão anual", "Fora do projeto", "fora"],
+  ["IX", "Controle de acesso", "Proteger", "Menor acesso e revisão de terceiros", "Trava de ações dos agentes e alerta de fornecedor", "mostrado"],
+  ["X", "Configuração segura", "Proteger", "Padrão por tipo de servidor e correções em dia", "Fora do projeto", "fora"],
+  ["XI", "Proteção da rede", "Proteger", "Rede dividida, com o Pix isolado", "Desenho da rede e efeito do isolamento no risco", "parcial"],
+  ["XII", "Certificados digitais", "Proteger", "Guarda, uso vigiado e revogação", "Alerta de uso e troca de chave no plano", "parcial"],
+  ["XIII", "Segurança na integração de sistemas", "Proteger", "Autorização por cliente em cada chamada", "Sinal de contas em sequência", "mostrado"],
+  ["XIV", "Inteligência de ameaças", "Identificar", "Vigiar vazamentos, internet profunda e grupos fechados", "Técnicas do MITRE ATT&CK ligadas a cada caso", "parcial"]],
+ "extras_pix": ["MFA para administrar o Pix e o STR", "Ambiente do Pix isolado dos outros sistemas", "Vigilância de credenciais e certificados", "Conferência da transação antes de assinar", "Chave privada fora do alcance de fornecedores"]
+}

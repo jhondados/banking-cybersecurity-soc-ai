@@ -1,0 +1,21 @@
+title: Chave do Pix usada fora do cofre
+id: ec705610-600d-57aa-9ae1-bb213a2999b5
+status: experimental
+description: Regra do projeto banking-cybersecurity-soc-ai. Os campos são somas por identidade e por hora. Ajuste os nomes e os limites ao seu banco.
+references:
+    - https://attack.mitre.org/techniques/T1552/004/
+author: Jhon Martinez
+date: 2026-12-30
+tags:
+    - attack.credential-access
+    - attack.t1552.004
+logsource:
+    product: banco-simulado
+    service: resumo-por-hora
+detection:
+    selecao:
+        chave_fora|gte: 1
+    condition: selecao
+falsepositives:
+    - Nenhum conhecido. Trate como incidente.
+level: critical

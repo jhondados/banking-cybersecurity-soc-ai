@@ -1,0 +1,21 @@
+title: Muitas senhas erradas
+id: 93206fbb-9227-5b9e-9d77-bdea63a4363a
+status: experimental
+description: Regra do projeto banking-cybersecurity-soc-ai. Os campos são somas por identidade e por hora. Ajuste os nomes e os limites ao seu banco.
+references:
+    - https://attack.mitre.org/techniques/T1110/004/
+author: Jhon Martinez
+date: 2026-12-30
+tags:
+    - attack.credential-access
+    - attack.t1110.004
+logsource:
+    product: banco-simulado
+    service: resumo-por-hora
+detection:
+    selecao:
+        falhas|gte: 60
+    condition: selecao
+falsepositives:
+    - Integração com senha vencida
+level: medium

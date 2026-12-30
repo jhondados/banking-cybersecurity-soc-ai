@@ -1,0 +1,21 @@
+title: Números de conta em sequência
+id: 2f5da8ec-1de2-5757-8a4a-df02da96a5dd
+status: experimental
+description: Regra do projeto banking-cybersecurity-soc-ai. Os campos são somas por identidade e por hora. Ajuste os nomes e os limites ao seu banco.
+references:
+    - https://attack.mitre.org/techniques/T1190/
+author: Jhon Martinez
+date: 2026-12-30
+tags:
+    - attack.initial-access
+    - attack.t1190
+logsource:
+    product: banco-simulado
+    service: resumo-por-hora
+detection:
+    selecao:
+        ids_em_sequencia|gte: 0.3
+    condition: selecao
+falsepositives:
+    - Teste interno da API
+level: high

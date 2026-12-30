@@ -1,0 +1,22 @@
+title: Avalanche de pedidos
+id: d70ca716-03ae-51d1-900b-c02f45e7a882
+status: experimental
+description: Regra do projeto banking-cybersecurity-soc-ai. Os campos são somas por identidade e por hora. Ajuste os nomes e os limites ao seu banco.
+references:
+    - https://attack.mitre.org/techniques/T1498/
+author: Jhon Martinez
+date: 2026-12-30
+tags:
+    - attack.impact
+    - attack.t1498
+logsource:
+    product: banco-simulado
+    service: resumo-por-hora
+detection:
+    selecao:
+        pedidos_api|gte: 12000
+    condition: selecao
+falsepositives:
+    - Campanha de vendas
+    - Dia de pagamento
+level: high

@@ -1,0 +1,5 @@
+{
+ "quem": "Leitura feita pelo Claude durante a construção do projeto, comparando cada resumo com os fatos. Não foi feita por um especialista em segurança.",
+ "antes": {"nome": "Fatos sem unidade", "total": 8, "barrados": 0, "com_erro": {"4": "disse que o aparelho novo custou R$ 1,00", "10": "trocou 114 MB por 114 mensagens", "58": "trocou R$ 449 mil por 449 reais", "87": "trocou 228 MB por 228 mensagens", "109": "trocou 119 MB por 119 mensagens", "125": "falou em credenciais roubadas, sem nenhum fato que mostrasse isso"}},
+ "depois": {"nome": "Fatos com unidade", "total": 8, "barrados": 1, "com_erro": {"4": "chamou o fornecedor e o sistema de dois clientes", "109": "trocou 119 MB por 119 mensagens, mesmo com a unidade no pedido"}}
+}

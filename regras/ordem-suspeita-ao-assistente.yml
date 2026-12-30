@@ -1,0 +1,21 @@
+title: Ordem suspeita ao assistente de IA
+id: d6621605-9e2c-5668-96be-159057fde9be
+status: experimental
+description: Regra do projeto banking-cybersecurity-soc-ai. Os campos são somas por identidade e por hora. Ajuste os nomes e os limites ao seu banco.
+references:
+    - https://attack.mitre.org/techniques/T1699/
+author: Jhon Martinez
+date: 2026-12-30
+tags:
+    - attack.execution
+    - attack.t1699
+logsource:
+    product: banco-simulado
+    service: resumo-por-hora
+detection:
+    selecao:
+        texto_suspeito|gte: 2
+    condition: selecao
+falsepositives:
+    - Cliente curioso testando o assistente
+level: high

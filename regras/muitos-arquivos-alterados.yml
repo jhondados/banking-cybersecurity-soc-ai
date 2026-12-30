@@ -1,0 +1,22 @@
+title: Muitos arquivos alterados
+id: 6199fc6a-3962-551d-a3a5-337c0ee14761
+status: experimental
+description: Regra do projeto banking-cybersecurity-soc-ai. Os campos são somas por identidade e por hora. Ajuste os nomes e os limites ao seu banco.
+references:
+    - https://attack.mitre.org/techniques/T1486/
+author: Jhon Martinez
+date: 2026-12-30
+tags:
+    - attack.impact
+    - attack.t1486
+logsource:
+    product: banco-simulado
+    service: resumo-por-hora
+detection:
+    selecao:
+        arquivos|gte: 1000
+    condition: selecao
+falsepositives:
+    - Cópia de segurança
+    - Migração programada
+level: critical

@@ -1,0 +1,21 @@
+title: MFA negado várias vezes
+id: 2bdc4029-5057-51e0-8b60-77f3a206d48e
+status: experimental
+description: Regra do projeto banking-cybersecurity-soc-ai. Os campos são somas por identidade e por hora. Ajuste os nomes e os limites ao seu banco.
+references:
+    - https://attack.mitre.org/techniques/T1621/
+author: Jhon Martinez
+date: 2026-12-30
+tags:
+    - attack.credential-access
+    - attack.t1621
+logsource:
+    product: banco-simulado
+    service: resumo-por-hora
+detection:
+    selecao:
+        mfa_negado|gte: 4
+    condition: selecao
+falsepositives:
+    - Pessoa com celular novo
+level: high

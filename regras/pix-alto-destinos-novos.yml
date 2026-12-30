@@ -1,0 +1,22 @@
+title: Pix alto para destinos novos
+id: b3880b57-2100-56ef-afb0-dc1909228092
+status: experimental
+description: Regra do projeto banking-cybersecurity-soc-ai. Os campos são somas por identidade e por hora. Ajuste os nomes e os limites ao seu banco.
+references:
+    - https://attack.mitre.org/techniques/T1657/
+author: Jhon Martinez
+date: 2026-12-30
+tags:
+    - attack.impact
+    - attack.t1657
+logsource:
+    product: banco-simulado
+    service: resumo-por-hora
+detection:
+    selecao:
+        pix_mil|gte: 4000
+        destinos_novos|gte: 15
+    condition: selecao
+falsepositives:
+    - Folha de pagamento de empresa nova
+level: critical
