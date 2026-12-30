@@ -1,0 +1,49 @@
+{
+ "meses": 36,
+ "inicio": "2024-01",
+ "origem": "simulado",
+ "golpes": [
+  {
+   "nome": "Falsa central do banco",
+   "taxa": 1.6,
+   "cresce": 0.22,
+   "sucesso": 0.045,
+   "perda": 2900
+  },
+  {
+   "nome": "Link falso por mensagem",
+   "taxa": 3.2,
+   "cresce": 0.1,
+   "sucesso": 0.018,
+   "perda": 1100
+  },
+  {
+   "nome": "Conta invadida com senha vazada",
+   "taxa": 0.9,
+   "cresce": -0.08,
+   "sucesso": 0.03,
+   "perda": 2400
+  },
+  {
+   "nome": "Celular roubado",
+   "taxa": 0.7,
+   "cresce": 0.05,
+   "sucesso": 0.07,
+   "perda": 3800
+  },
+  {
+   "nome": "Troca de chip",
+   "taxa": 0.25,
+   "cresce": -0.15,
+   "sucesso": 0.09,
+   "perda": 5200
+  },
+  {
+   "nome": "Acesso remoto ao celular",
+   "taxa": 0.6,
+   "cresce": 0.35,
+   "sucesso": 0.06,
+   "perda": 4600
+  }
+ ]
+}

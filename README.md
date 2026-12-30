@@ -16,6 +16,10 @@
 | Incidentes e triagem (SOC) | [`bancosec/correlacao.py`](bancosec/correlacao.py) |
 | Agentes, resposta e aprovação humana (SOAR) | [`bancosec/agentes.py`](bancosec/agentes.py) |
 | IA generativa e ataque de prompt | [`experimento_llm.py`](experimento_llm.py) |
+| Engenharia de dados com PySpark | [`spark/`](spark/README.md), com testes e comparação com o motor original |
+| Desenho na AWS (não implantado) | [`spark/AWS.md`](spark/AWS.md) |
+| Entrada para os dados de um banco | [`spark/ENTRADA.md`](spark/ENTRADA.md) |
+| Mapa do Brasil com Pix real, IBGE, IDH, análises e projeções | [`mapa/`](mapa/) e [fontes](spark/FONTES.md) |
 | Risco cibernético em reais | [`bancosec/risco.py`](bancosec/risco.py) e [`dados/riscos.json`](dados/riscos.json) |
 | Planos de contingência | [`dados/planos.json`](dados/planos.json) |
 | Banco Central, NIST e LGPD | [`dados/normas.json`](dados/normas.json) |
@@ -81,6 +85,8 @@ python experimento_llm.py     # precisa do Ollama e do modelo qwen3.5:4b
 python exporta.py             # gera os dados do painel
 ```
 
+O módulo em Spark tem dependências e testes próprios. Veja [`spark/README.md`](spark/README.md).
+
 ## Normas e padrões usados como referência
 
 [Resolução CMN 4.893, com a redação da 5.274](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5274) · [MITRE ATT&CK](https://attack.mitre.org/) · [NIST CSF 2.0](https://www.nist.gov/cyberframework) · [NIST SP 800-61](https://csrc.nist.gov/pubs/sp/800/61/r3/final) · [OWASP para IA generativa](https://genai.owasp.org/llm-top-10/) · [ANPD, comunicação de incidentes](https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis) · [Sigma](https://sigmahq.io/) · [FAIR](https://www.fairinstitute.org/)
@@ -90,6 +96,7 @@ python exporta.py             # gera os dados do painel
 - O simulador e as regras do investigador foram feitos pelo mesmo autor. Em um banco real, o acerto seria menor.
 - Os ataques simulados deixam sinais claros. Um invasor paciente apareceria menos.
 - As perdas e o efeito dos controles são premissas de exemplo.
+- No mapa, Pix, população, PIB, idade, IDH e contornos são reais. Os golpes por cidade são sorteados e não descrevem nenhuma cidade.
 - O teste com modelo de linguagem tem 32 casos. Diferenças de um ou dois podem ser sorte.
 
 ## Autor

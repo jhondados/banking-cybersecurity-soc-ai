@@ -16,6 +16,10 @@
 | Incident correlation and triage (SOC) | [`bancosec/correlacao.py`](bancosec/correlacao.py) |
 | Agents, response and human approval (SOAR) | [`bancosec/agentes.py`](bancosec/agentes.py) |
 | Generative AI and prompt injection | [`experimento_llm.py`](experimento_llm.py) |
+| Data engineering with PySpark | [`spark/`](spark/README.md) (in Portuguese), tested against the original engine |
+| AWS design (not deployed) | [`spark/AWS.md`](spark/AWS.md) |
+| Plugging in a bank's own data | [`spark/ENTRADA.md`](spark/ENTRADA.md) |
+| Map of Brazil with real Pix and census data and simulated scams | [`mapa/`](mapa/) |
 | Cyber risk in money | [`bancosec/risco.py`](bancosec/risco.py) |
 | Contingency plans | [`dados/planos.json`](dados/planos.json) |
 | Central Bank of Brazil, NIST and LGPD mapping | [`dados/normas.json`](dados/normas.json) |

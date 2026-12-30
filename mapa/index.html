@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O mapa do Pix e dos golpes, cidade por cidade · Jhon Martinez</title>
+<meta name="description" content="Mapa dos 5.571 municípios com Pix real do Banco Central, população, PIB e IDH reais e golpes bancários simulados. Filtros, análises, projeções e arquitetura em Spark e AWS.">
+<link rel="preload" href="plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pula" href="#lugar">Pular para os dados</a>
+<header class="topo">
+  <p class="autor"><a href="https://jhonmartinez.com">Jhon Martinez</a></p>
+  <nav aria-label="Partes da página"><a href="#mapa">Mapa</a><a href="#real">Pix real</a><a href="#analises">Golpes</a><a href="#projecao">Projeção</a><a href="#ese">E se?</a><a href="#plugar">Seu banco</a><a href="#caminho">Como funciona</a><a href="#dados">Dados e limites</a></nav>
+</header>
+<main>
+<section class="palco" id="mapa" aria-label="Mapa">
+  <div class="abre">
+    <h1>O mapa do Pix e dos golpes</h1>
+    <p data-banco="O Pix vem do Banco Central, e os golpes vêm dos arquivos deste banco. Escolha um estado, entre em um município e cruze os dois.">O Pix é real, cidade por cidade. Os golpes por cidade são de um banco inventado, porque esse dado não é público. Escolha um estado, entre em um município e cruze os dois.</p>
+    <p class="selo"><b class="real">Real: Pix, população, PIB, idade e IDH</b><b class="sim" data-banco="Do banco: clientes e golpes. Uso interno, não publique">Simulado: clientes e golpes</b></p>
+  </div>
+  <div class="tela">
+    <div class="filtros" id="filtros" role="group" aria-label="Filtros"></div>
+    <div class="quadro" id="quadro">
+      <canvas id="cv" role="img" aria-label="Mapa do Brasil por município. A tabela mais abaixo traz os mesmos valores."></canvas>
+      <canvas id="cp" aria-hidden="true"></canvas>
+      <div class="caminho" id="migalha"></div>
+      <div class="zoom"><button type="button" id="mais" aria-label="Aproximar">+</button><button type="button" id="menos" aria-label="Afastar">−</button></div>
+      <div class="legenda" id="legenda"></div>
+      <div class="dica" id="dica" hidden></div>
+      <p class="espera" id="espera">Carregando 5.571 municípios…</p>
+    </div>
+    <aside class="lugar" id="lugar" aria-live="polite" tabindex="-1"></aside>
+  </div>
+  <div class="tempo" id="tempo"></div>
+</section>
+<section class="faixa verde" id="real"><div class="meio">
+  <h2>Pix e fraudes, com dados reais</h2><p class="nota" data-escopo-real></p>
+  <div class="grade" id="gr"></div>
+</div></section>
+<section class="faixa" id="analises"><div class="meio">
+  <h2 data-banco="Golpes registrados pelo banco">Golpes no banco simulado</h2><p class="nota" data-escopo></p>
+  <div class="grade" id="ga"></div>
+</div></section>
+<section class="faixa alt" id="projecao"><div class="meio">
+  <h2><span data-banco="Golpes registrados">Golpes simulados</span>: projeção para <span data-prox>2027</span></h2><p class="nota" data-escopo></p>
+  <div id="gp"></div>
+</div></section>
+<section class="faixa" id="ese"><div class="meio">
+  <h2>E se o banco se proteger mais?</h2><p class="nota">Mude os controles. O efeito de cada proteção é uma premissa de exemplo, e você pode trocar.</p>
+  <div id="ge"></div>
+</div></section>
+<section class="faixa" id="plugar"><div class="meio">
+  <h2>E com os dados de um banco?</h2><p class="nota">O painel já tem uma entrada para isso. O banco diz qual coluna dele é qual, e o módulo confere, protege e monta este mesmo mapa dentro do ambiente do banco.</p>
+  <div id="gb"></div>
+</div></section>
+<section class="noite" id="caminho"><div class="meio">
+  <h2>O caminho de um registro até o alerta</h2><p class="nota">Este é o segundo banco de dados do projeto: 90 dias de registros internos de um banco simulado, processados no Spark. Os números abaixo foram medidos.</p>
+  <div id="gc"></div>
+</div></section>
+<section class="faixa" id="dados"><div class="meio" id="gd"></div></section>
+</main>
+<footer><p>Feito por <a href="https://jhonmartinez.com">Jhon Martinez</a> com apoio do Claude, da Anthropic. <a href="https://github.com/jhondados/banking-cybersecurity-soc-ai">Código no GitHub</a>. IBGE, Ipea e AWS são citados como fonte ou tecnologia e não patrocinam este projeto.</p></footer>
+<script type="module" src="app.js"></script>
+<noscript>Este mapa precisa de JavaScript. Os dados estão na pasta mapa/dados do repositório.</noscript>
+</body></html>

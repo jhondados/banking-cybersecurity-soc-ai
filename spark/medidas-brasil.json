@@ -1,0 +1,13 @@
+{
+ "linhas": 1203336,
+ "municipios": 5571,
+ "brasil": {
+  "uf": null,
+  "tentativas": 3980436,
+  "sucessos": 145328,
+  "perda": 441861650.06,
+  "municipios": 5571
+ },
+ "estados": 27,
+ "segundos": 38.0
+}

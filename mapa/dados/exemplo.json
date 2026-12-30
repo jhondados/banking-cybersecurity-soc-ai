@@ -1,0 +1,107 @@
+{
+ "ataque": "Fornecedor invadido desvia Pix",
+ "bruto": [
+  "{\"id\": \"0229652-3-0\", \"quando\": \"2026-08-25T01:11:00-03:00\", \"fonte\": \"computador\", \"entidade\": \"forn-009\", \"tipo\": \"fornecedor\", \"ip\": \"10.52.3.65\", \"dados\": {\"comandos_admin\": 3.0, \"arquivos\": 4.0}}",
+  "{\"id\": \"0229652-1-0\", \"quando\": \"2026-08-25T01:01:00-03:00\", \"fonte\": \"rede\", \"entidade\": \"forn-009\", \"tipo\": \"fornecedor\", \"ip\": \"10.52.1.65\", \"dados\": {\"maquinas\": 1.0, \"mb_saida\": 13.0}}",
+  "{\"id\": \"0229652-2-0\", \"quando\": \"2026-08-25T01:46:00-03:00\", \"fonte\": \"banco_de_dados\", \"entidade\": \"forn-009\", \"tipo\": \"fornecedor\", \"ip\": \"10.52.2.65\", \"dados\": {\"consultas\": 13.0}}",
+  "{\"id\": \"0229652-4-0\", \"quando\": \"2026-08-25T01:56:00-03:00\", \"fonte\": \"cofre_de_chaves\", \"entidade\": \"forn-009\", \"tipo\": \"fornecedor\", \"ip\": \"10.52.4.65\", \"dados\": {\"chave_fora\": 2.0}}"
+ ],
+ "limpo": [
+  {
+   "id": "0229652-2-0",
+   "quando": "2026-08-25T01:46:00.000-03:00",
+   "fonte": "banco_de_dados",
+   "tipo": "fornecedor",
+   "chegada": "2026-08-25",
+   "quem": "926b51f6d2e824e651506fbd257a50c21bf4f329b8ec4d62bed5a873120aac46",
+   "rede": "10.52.2.0",
+   "hora": 1,
+   "dados": {
+    "consultas": 13.0
+   },
+   "data": "2026-08-25"
+  },
+  {
+   "id": "0229652-3-0",
+   "quando": "2026-08-25T01:11:00.000-03:00",
+   "fonte": "computador",
+   "tipo": "fornecedor",
+   "chegada": "2026-08-26",
+   "quem": "926b51f6d2e824e651506fbd257a50c21bf4f329b8ec4d62bed5a873120aac46",
+   "rede": "10.52.3.0",
+   "hora": 1,
+   "dados": {
+    "comandos_admin": 3.0,
+    "arquivos": 4.0
+   },
+   "data": "2026-08-25"
+  },
+  {
+   "id": "0229652-1-0",
+   "quando": "2026-08-25T01:01:00.000-03:00",
+   "fonte": "rede",
+   "tipo": "fornecedor",
+   "chegada": "2026-08-25",
+   "quem": "926b51f6d2e824e651506fbd257a50c21bf4f329b8ec4d62bed5a873120aac46",
+   "rede": "10.52.1.0",
+   "hora": 1,
+   "dados": {
+    "maquinas": 1.0,
+    "mb_saida": 13.0
+   },
+   "data": "2026-08-25"
+  },
+  {
+   "id": "0229652-4-0",
+   "quando": "2026-08-25T01:56:00.000-03:00",
+   "fonte": "cofre_de_chaves",
+   "tipo": "fornecedor",
+   "chegada": "2026-08-25",
+   "quem": "926b51f6d2e824e651506fbd257a50c21bf4f329b8ec4d62bed5a873120aac46",
+   "rede": "10.52.4.0",
+   "hora": 1,
+   "dados": {
+    "chave_fora": 2.0
+   },
+   "data": "2026-08-25"
+  }
+ ],
+ "pronto": {
+  "quem": "926b51f6d2e824e651506fbd257a50c21bf4f329b8ec4d62bed5a873120aac46",
+  "tipo": "fornecedor",
+  "hora": 1,
+  "falhas": 0.0,
+  "mfa_negado": 0.0,
+  "pais_novo": 0.0,
+  "aparelho_novo": 0.0,
+  "maquinas": 1.0,
+  "consultas": 13.0,
+  "mb_saida": 13.0,
+  "comandos_admin": 3.0,
+  "pix_mil": 0.0,
+  "destinos_novos": 0.0,
+  "chave_fora": 2.0,
+  "programa_raro": 0.0,
+  "arquivos": 4.0,
+  "pedidos_api": 0.0,
+  "ids_em_sequencia": 0.0,
+  "texto_suspeito": 0.0,
+  "dia": 85,
+  "desvio_maquinas": -0.43227060905526826,
+  "desvio_consultas": 0.05312675429502001,
+  "desvio_mb_saida": 0.022196380518113568,
+  "desvio_comandos_admin": 1.108394834900621,
+  "desvio_pix_mil": 0.0,
+  "desvio_destinos_novos": 0.0,
+  "desvio_arquivos": -0.0035432051314523427,
+  "desvio_pedidos_api": 0.0,
+  "desvio_falhas": -0.141756417475018,
+  "fora_do_horario": 1.0,
+  "fim_de_semana": 0.0,
+  "regras": [
+   "Chave do Pix fora do cofre"
+  ],
+  "aviso_regra": true,
+  "data": "2026-08-25"
+ }
+}

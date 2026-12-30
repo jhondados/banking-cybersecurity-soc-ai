@@ -1,0 +1,52 @@
+{
+ "brasil": {
+  "uf": null,
+  "tentativas": 3980436,
+  "sucessos": 145328,
+  "perda": 441861650.06,
+  "municipios": 5571,
+  "linhas": 1203336,
+  "segundos": 38.0
+ },
+ "soc": {
+  "defeitos_colocados": {
+   "bons": 1338878,
+   "repetidos": 6656,
+   "quebrados": 1343,
+   "impossiveis": 1316,
+   "atrasados": 13544
+  },
+  "qualidade": {
+   "lidas": 1348193,
+   "recusadas": {
+    "linha quebrada": 1343,
+    "valor impossível": 1316
+   },
+   "repetidas": 6656,
+   "limpas": 1338878,
+   "atrasadas": 13544,
+   "horas": 243679
+  },
+  "maior_diferenca": 1.509903313490213e-14,
+  "regras_diferentes": 0,
+  "avisos_motor": 1930,
+  "avisos_spark": 1928,
+  "avisos_diferentes": 8,
+  "notas_diferentes_com_9_casas": 0,
+  "medida": {
+   "avisos_dia": 21.7,
+   "falsos_dia": 15.3,
+   "recall": 0.861,
+   "precisao": 0.2949,
+   "ataques": 32,
+   "pegos": 32,
+   "antes_do_fim": 31
+  },
+  "segundos": {
+   "motor": 3.7,
+   "gerar_registros": 13.9,
+   "abrir_spark": 4.3,
+   "processar": 38.7
+  }
+ }
+}
